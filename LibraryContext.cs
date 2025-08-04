@@ -31,16 +31,7 @@ namespace Library_EF
             modelBuilder.Entity<Genre>().HasMany(b => b.Books).WithOne(g => g.Genre).HasForeignKey(f => f.GenreId);
 
             modelBuilder.Entity<Book>().HasKey(K => K.Id);
-            modelBuilder.Entity<Book>().Property(n => n.Name).IsRequired().HasMaxLength(30).HasColumnType("varchar(30)");
             modelBuilder.Entity<Book>().Property(n => n.Title).IsRequired().HasMaxLength(30).HasColumnType("varchar(30)");
         }
-
-        /*protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {
-          *//*  if (!optionsBuilder.IsConfigured) 
-            {
-                optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=MyDb;Username=postgres;Password=mypassword");
-            }*//*
-        }*/
     }
 }

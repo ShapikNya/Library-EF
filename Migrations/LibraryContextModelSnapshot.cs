@@ -53,11 +53,6 @@ namespace Library_EF.Migrations
                     b.Property<int>("GenreId")
                         .HasColumnType("integer");
 
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasMaxLength(30)
-                        .HasColumnType("varchar(30)");
-
                     b.Property<int>("PublicationYear")
                         .HasColumnType("integer");
 

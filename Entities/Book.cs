@@ -9,7 +9,6 @@ namespace Library_EF.Entities
     public class Book
     {
         public int Id { get; set; } 
-        public string Name { get; set; }
         public string Title { get; set; }
         public int PublicationYear { get; set; }
 
